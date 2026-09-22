@@ -19,3 +19,6 @@ hyprland/.config/hypr/private.conf
 
 # Fish universal-variable cache churns and records local plugin/paths
 fish/.config/fish/fish_variables
+
+# Python bytecode from the overview scripts and tests
+__pycache__/
