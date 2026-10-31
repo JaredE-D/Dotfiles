@@ -120,7 +120,7 @@ class Overview(Gtk.Application):
 
     # -- actions ------------------------------------------------------------
     def switch(self, ws_id: int) -> None:
-        subprocess.Popen(["hyprctl", "dispatch", "workspace", str(ws_id)],
+        subprocess.Popen(["hyprctl", "dispatch", f"hl.dsp.focus({{ workspace = {ws_id} }})"],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         self.quit()
 

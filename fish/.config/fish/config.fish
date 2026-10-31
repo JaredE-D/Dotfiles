@@ -31,3 +31,7 @@ end
 export PATH="$HOME/.local/bin:$PATH"
 
 export PATH="~/.npm-global/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/home/Jared/.local/bin" $PATH

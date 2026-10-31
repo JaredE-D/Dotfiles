@@ -14,8 +14,9 @@
 .claude/
 .gitmodules
 
-# Private Hyprland values (personal URLs etc.), sourced from hyprland.conf
+# Private Hyprland values (personal URLs etc.), loaded by hyprland.lua
 hyprland/.config/hypr/private.conf
+hyprland/.config/hypr/private.lua
 
 # Fish universal-variable cache churns and records local plugin/paths
 fish/.config/fish/fish_variables

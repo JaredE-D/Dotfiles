@@ -24,7 +24,7 @@ move_all() {
     hyprctl -j clients | jq -r --argjson from "$from" \
         '.[] | select(.workspace.id == $from) | .address' |
         while read -r addr; do
-            hyprctl dispatch movetoworkspacesilent "$to,address:$addr"
+            hyprctl dispatch "hl.dsp.window.move({ window = \"address:$addr\", workspace = $to, follow = false })"
         done
 }
 
@@ -32,4 +32,4 @@ move_all "$cur" "$scratch"
 move_all "$target" "$cur"
 move_all "$scratch" "$target"
 
-hyprctl dispatch workspace "$target"
+hyprctl dispatch "hl.dsp.focus({ workspace = $target })"
