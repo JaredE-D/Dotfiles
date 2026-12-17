@@ -210,6 +210,10 @@ hl.bind(mainMod .. " + SHIFT + J", hl.dsp.exec_cmd("xdg-open \"" .. private.note
 hl.bind(mainMod .. " + R",         hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + W",         hl.dsp.exec_cmd("google-chrome-stable"))
 
+-- Notification center (swaync). -sw: don't block if swaync isn't running yet.
+hl.bind(mainMod .. " + N",         hl.dsp.exec_cmd("swaync-client -t -sw")) -- toggle panel
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("swaync-client -d -sw")) -- toggle Do-Not-Disturb
+
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
